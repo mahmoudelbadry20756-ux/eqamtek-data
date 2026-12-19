@@ -17,8 +17,8 @@
   try {
 
     /* ====== الإعدادات: غيّر السطرين دول وبس ====== */
-    var PAYLOAD_URL = 'https://mahmoudelbadry20756-ux.github.io/eqamtek-data/eqamtek.json';
-    var BACKUP_URL  = ''; /* لينك Apps Script كخطة بديلة — سيبه فاضي لو مش عايزه */
+    var PAYLOAD_URL = 'https://eqamtek-data.pages.dev/eqamtek.json';
+    var BACKUP_URL  = 'https://script.google.com/macros/s/AKfycbwbV3hY7MuqVZjjHV1AGkY8dVVuIW9yhSN3b2W8MB2CttXyMCBb4ZZLmqJ2QGJawoYGVQ/exec=; /* لينك Apps Script كخطة بديلة — سيبه فاضي لو مش عايزه */
     var TTL_MS      = 6 * 60 * 60 * 1000; /* 6 ساعات، وبعدها يتأكد من الشبكة في الخلفية */
     /* ============================================= */
 
